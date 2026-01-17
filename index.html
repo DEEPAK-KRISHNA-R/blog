@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeoGreen Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <h1 class="logo">NeoGreen Blog</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#posts">Posts</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Welcome to the Future of Blogging</h2>
+      <p>Futuristic UI, neon vibes, and premium content at your fingertips.</p>
+      <button class="btn-glow" onclick="scrollToPosts()">Explore Posts</button>
+    </div>
+  </section>
+
+  <!-- Blog Posts -->
+  <section id="posts" class="posts container">
+    <article class="post-card">
+      <div class="post-image" style="background-image:url('https://source.unsplash.com/600x400/?tech')"></div>
+      <div class="post-content">
+        <h3>Latest Tech Trends in 2026</h3>
+        <p>Discover the emerging technologies that are shaping the world of tomorrow.</p>
+        <button class="btn-glow" onclick="readMore('Tech Trends')">Read More</button>
+      </div>
+    </article>
+
+    <article class="post-card">
+      <div class="post-image" style="background-image:url('https://source.unsplash.com/600x400/?travel')"></div>
+      <div class="post-content">
+        <h3>Top Travel Destinations</h3>
+        <p>Experience breathtaking locations curated for modern explorers.</p>
+        <button class="btn-glow" onclick="readMore('Travel Destinations')">Read More</button>
+      </div>
+    </article>
+
+    <article class="post-card">
+      <div class="post-image" style="background-image:url('https://source.unsplash.com/600x400/?food')"></div>
+      <div class="post-content">
+        <h3>Delicious Recipes to Try</h3>
+        <p>Elevate your cooking game with these creative and tasty dishes.</p>
+        <button class="btn-glow" onclick="readMore('Recipes')">Read More</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- Categories -->
+  <section id="categories" class="categories container">
+    <h2>Categories</h2>
+    <div class="category-list">
+      <div class="category">Tech</div>
+      <div class="category">Travel</div>
+      <div class="category">Food</div>
+      <div class="category">Lifestyle</div>
+      <div class="category">Gaming</div>
+      <div class="category">Science</div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about container">
+    <h2>About Me</h2>
+    <p>I am a futuristic blogger delivering premium content with a high-end UI experience. Dive into topics that ignite your curiosity and stay ahead of trends.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 NeoGreen Blog. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
